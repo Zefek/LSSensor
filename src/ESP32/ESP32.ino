@@ -156,7 +156,7 @@ void SamplerTask(void* arg)
       durMax = 0;
     }
 
-    vTaskDelayUntil(&last, pdMS_TO_TICKS(SAMPLE_INTERVAL_MS));
+    xTaskDelayUntil(&last, pdMS_TO_TICKS(SAMPLE_INTERVAL_MS));
   }
 }
 
